@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turboai-surrogates"
+version = "1.0.0"
+description = "Operating-point surrogates of a transonic turbine cascade: Gaussian processes, POD-GP, MLP, active learning, web page"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["turboai @ git+https://github.com/ignaciofuertecarrasco/TurboAI", "scikit-learn>=1.5", "joblib>=1.4", "torch>=2.5", "onnx>=1.16", "onnxruntime>=1.18"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+include = ["turboai_surrogates*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
