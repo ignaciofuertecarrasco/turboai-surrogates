@@ -67,7 +67,7 @@ with 56 fine-mesh runs and shows how a few of them correct it.
 ## How many simulations are needed?
 
 Active learning (the next CFD run is placed where the Gaussian process is least certain) reaches with
-about 20 runs the accuracy that random sampling reaches with about 50. Shaded bands: spread over five repetitions.
+about 20 runs the accuracy that random sampling reaches with about 50. Shaded bands: spread over three repetitions (random seeds).
 
 ![active learning](results/active_learning.png)
 
