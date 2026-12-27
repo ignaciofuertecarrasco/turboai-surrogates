@@ -161,13 +161,13 @@ def figures(npz, out):
     ax.set_yscale("log")
     ax.grid(alpha=0.3, which="both")
     ax.legend(frameon=False)
-    ax.set_title("How many CFD runs does the surrogate need?")
+    ax.set_title("Test error against the number of CFD runs")
     fig.tight_layout()
     fig.savefig(out / "active_learning.png", dpi=160)
     plt.close(fig)
 
     plots.relevance(gps, FEATURE_NAMES, out / "sensitivity.png",
-                    "What drives each output? (GP automatic relevance determination)")
+                    "Relevance of each input (GP length scales)")
 
 
 if __name__ == "__main__":
